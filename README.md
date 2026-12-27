@@ -8,12 +8,16 @@ English | [فارسی](README.FA.md)
 
 **Polaris Mench** (پولاریس منچ) is a full 3D Ludo table inside a single `index.html`: a warm wooden board you orbit, tilt and zoom with mouse, touch or keyboard; shaped tokens in three designs and eight colours; bots at three levels — or pass-and-play with up to four friends on one device; the complete classic ruleset — yard exits on a 6, captures, safe start squares, two-token blockades, bonus rolls, the triple-six forfeit and the exact-finish home lane; eight match modes including 2-vs-2 teams; automatic saving that lets you put a match down and pick it up later exactly where it stood; and a Persian/English interface that flips between full right-to-left and left-to-right with one tap. The 3D engine, the Persian typography and even the sound effects are baked into the file — it plays from a double-click with no install, no server, no account, and the browser is *forbidden by policy* from making a single network request.
 
-[![license](https://img.shields.io/badge/license-Apache--2.0-informational)](#license)
-[![offline](https://img.shields.io/badge/offline-100%25-2ea44f)](#privacy-data)
-[![one file](https://img.shields.io/badge/one%20file-745%20KB-0969da)](#project-structure)
-[![engine](https://img.shields.io/badge/three.js-r160-049ef4)](#how-it-works)
-[![telemetry](https://img.shields.io/badge/telemetry-none-0b7d72)](#privacy-data)
-[![self-tests](https://img.shields.io/badge/self--tests-36%20passing-8a6320)](#self-tests)
+**V5 · 3D Ludo · 8 match modes · ≈746 KiB**
+
+[![offline 100%](https://img.shields.io/badge/offline-100%25-0b7d72)](#)
+[![one HTML file](https://img.shields.io/badge/file-one%20HTML-2dd4bf)](#)
+[![no telemetry](https://img.shields.io/badge/telemetry-none-0b7d72)](#)
+[![zero dependencies](https://img.shields.io/badge/dependencies-0-2ea44f)](#)
+[![Persian and English](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#)
+[![Apache 2.0 license](https://img.shields.io/badge/license-Apache--2.0-blue)](#)
+
+**▶ [Play online](https://polaris-void.github.io/Polaris-Mench/)** · **⬇ [Download Polaris-Mench.html (V5)](https://github.com/Polaris-Void/Polaris-Mench/releases/download/V5/Polaris-Mench.html)** · [Features](#features) · [Match modes](#match-modes--one-board-eight-ways-to-play) · [Controls](#controls--shortcuts)
 
 </div>
 
@@ -25,13 +29,15 @@ English | [فارسی](README.FA.md)
 
 Most web games are tenants of somebody else's infrastructure: an account, a CDN, a patch server — and the day any of those disappears, your game stops working. Polaris Mench takes the opposite bet: everything the game will ever need is decided the moment you receive the file.
 
-| | Typical web game | Polaris Mench |
-| :--- | :--- | :--- |
-| Internet | required, every session | never — the file ships everything |
-| Install | account, store, launcher | double-click one file |
-| Sounds & fonts | fetched from a CDN | embedded — zero downloads |
-| Privacy | analytics beacons | no request is even possible (CSP) |
-| Shelf life | dies when the server does | runs as long as browsers run |
+<table width="100%">
+<thead><tr><th align="left"></th><th align="left">Typical web game</th><th align="left">Polaris Mench</th></tr></thead><tbody>
+<tr><td align="left">Internet</td><td align="left">required, every session</td><td align="left">never — the file ships everything</td></tr>
+<tr><td align="left">Install</td><td align="left">account, store, launcher</td><td align="left">double-click one file</td></tr>
+<tr><td align="left">Sounds &amp; fonts</td><td align="left">fetched from a CDN</td><td align="left">embedded — zero downloads</td></tr>
+<tr><td align="left">Privacy</td><td align="left">analytics beacons</td><td align="left">no request is even possible (CSP)</td></tr>
+<tr><td align="left">Shelf life</td><td align="left">dies when the server does</td><td align="left">runs as long as browsers run</td></tr>
+</tbody></table>
+
 
 You can put `index.html` on a USB stick, e-mail it to yourself, or bury it in an archive for ten years — open it and it plays, online or off.
 
@@ -86,16 +92,18 @@ The game is deliberately cut into two halves that never leak into each other:
 
 ## Match modes — one board, eight ways to play
 
-| Mode | Active seats | Sides | In "vs AI" you get |
-| :--- | :---: | :--- | :--- |
-| **1 vs 1** | 2 | A vs B | one rival bot |
-| **1 vs 2** | 3 | one against two | two rival bots |
-| **1 vs 3** | 4 | one against three | three rival bots |
-| **2 vs 2 · Teams** | 4 | A+A vs B+B | one partner bot, two rivals |
-| **3 vs 1** | 4 | A+A+A vs B | two partner bots, one rival |
-| **Free-for-all · 2** | 2 | everyone solo | one rival bot |
-| **Free-for-all · 3** | 3 | everyone solo | two rival bots |
-| **Free-for-all · 4** | 4 | everyone solo | three rival bots |
+<table width="100%">
+<thead><tr><th align="left">Mode</th><th align="left">Active seats</th><th align="left">Sides</th><th align="left">In &quot;vs AI&quot; you get</th></tr></thead><tbody>
+<tr><td align="left"><strong>1 vs 1</strong></td><td align="left">2</td><td align="left">A vs B</td><td align="left">one rival bot</td></tr>
+<tr><td align="left"><strong>1 vs 2</strong></td><td align="left">3</td><td align="left">one against two</td><td align="left">two rival bots</td></tr>
+<tr><td align="left"><strong>1 vs 3</strong></td><td align="left">4</td><td align="left">one against three</td><td align="left">three rival bots</td></tr>
+<tr><td align="left"><strong>2 vs 2 · Teams</strong></td><td align="left">4</td><td align="left">A+A vs B+B</td><td align="left">one partner bot, two rivals</td></tr>
+<tr><td align="left"><strong>3 vs 1</strong></td><td align="left">4</td><td align="left">A+A+A vs B</td><td align="left">two partner bots, one rival</td></tr>
+<tr><td align="left"><strong>Free-for-all · 2</strong></td><td align="left">2</td><td align="left">everyone solo</td><td align="left">one rival bot</td></tr>
+<tr><td align="left"><strong>Free-for-all · 3</strong></td><td align="left">3</td><td align="left">everyone solo</td><td align="left">two rival bots</td></tr>
+<tr><td align="left"><strong>Free-for-all · 4</strong></td><td align="left">4</td><td align="left">everyone solo</td><td align="left">three rival bots</td></tr>
+</tbody></table>
+
 
 In the *Friendly* tab the same layouts become pass-and-play seats — all humans, one device, one turn each. Team modes share a single victory: the first side to bring **all eight** tokens (four per player) home wins, and a finished player keeps piloting the partner's tokens.
 
@@ -103,11 +111,13 @@ In the *Friendly* tab the same layouts become pass-and-play seats — all humans
 
 Every level reads only the engine's legal moves and scores them — none of them cheats.
 
-| Level | How it plays |
-| :--- | :--- |
-| **Easy** | plays almost at random, taking a capture only about half the time one is available — a gentle opponent for children and newcomers |
-| **Normal** | scores every legal move — captures, home arrivals, safe squares, forming blockades, plain progress — and keeps an eye on danger, with a healthy dose of human-like sloppiness |
-| **Hard** | the same scoring with sharp weights and almost no randomness: it hunts captures, dodges threatened squares, builds blockades and races for home |
+<table width="100%">
+<thead><tr><th align="left">Level</th><th align="left">How it plays</th></tr></thead><tbody>
+<tr><td align="left"><strong>Easy</strong></td><td align="left">plays almost at random, taking a capture only about half the time one is available — a gentle opponent for children and newcomers</td></tr>
+<tr><td align="left"><strong>Normal</strong></td><td align="left">scores every legal move — captures, home arrivals, safe squares, forming blockades, plain progress — and keeps an eye on danger, with a healthy dose of human-like sloppiness</td></tr>
+<tr><td align="left"><strong>Hard</strong></td><td align="left">the same scoring with sharp weights and almost no randomness: it hunts captures, dodges threatened squares, builds blockades and races for home</td></tr>
+</tbody></table>
+
 
 And the honest part: the self-tests **simulate complete games for every mode × every level** and require them to finish — a bot that stalls or breaks the rules cannot pass the build.
 
@@ -117,28 +127,32 @@ Pick a tab, pick a mode, dress the seats and press **Start game**. From then on 
 
 Preferences are remembered where they belong:
 
-| | **Always on** | **Per game** |
-| :--- | :--- | :--- |
-| Speed, sound, camera, language | remembered across sessions | one tap on the toolbar |
-| Seat colours, token models, bot levels | chosen in the lobby | saved with the match |
+<table width="100%">
+<thead><tr><th align="left"></th><th align="left"><strong>Always on</strong></th><th align="left"><strong>Per game</strong></th></tr></thead><tbody>
+<tr><td align="left">Speed, sound, camera, language</td><td align="left">remembered across sessions</td><td align="left">one tap on the toolbar</td></tr>
+<tr><td align="left">Seat colours, token models, bot levels</td><td align="left">chosen in the lobby</td><td align="left">saved with the match</td></tr>
+</tbody></table>
+
 
 ## Controls & shortcuts
 
-| Input | Action |
-| :--- | :--- |
-| Drag (mouse / trackpad) | orbit the table |
-| Wheel / two-finger scroll | zoom |
-| Right-drag | pan |
-| One finger / pinch / two fingers | orbit / zoom / pan on touch |
-| `Space` | roll the dice |
-| `←` `→` / `↑` `↓` | orbit / tilt the camera |
-| `+` / `−` | zoom |
-| `R` | recenter the camera |
-| `F` | fullscreen |
-| `L` | turn log |
-| `S` | game speed |
-| `Esc` | close panels |
-| Camera button | auto-follow (behind the active player) / free view |
+<table width="100%">
+<thead><tr><th align="left">Input</th><th align="left">Action</th></tr></thead><tbody>
+<tr><td align="left">Drag (mouse / trackpad)</td><td align="left">orbit the table</td></tr>
+<tr><td align="left">Wheel / two-finger scroll</td><td align="left">zoom</td></tr>
+<tr><td align="left">Right-drag</td><td align="left">pan</td></tr>
+<tr><td align="left">One finger / pinch / two fingers</td><td align="left">orbit / zoom / pan on touch</td></tr>
+<tr><td align="left"><code>Space</code></td><td align="left">roll the dice</td></tr>
+<tr><td align="left"><code>←</code> <code>→</code> / <code>↑</code> <code>↓</code></td><td align="left">orbit / tilt the camera</td></tr>
+<tr><td align="left"><code>+</code> / <code>−</code></td><td align="left">zoom</td></tr>
+<tr><td align="left"><code>R</code></td><td align="left">recenter the camera</td></tr>
+<tr><td align="left"><code>F</code></td><td align="left">fullscreen</td></tr>
+<tr><td align="left"><code>L</code></td><td align="left">turn log</td></tr>
+<tr><td align="left"><code>S</code></td><td align="left">game speed</td></tr>
+<tr><td align="left"><code>Esc</code></td><td align="left">close panels</td></tr>
+<tr><td align="left">Camera button</td><td align="left">auto-follow (behind the active player) / free view</td></tr>
+</tbody></table>
+
 
 ## Languages — one steady layout
 
@@ -197,14 +211,16 @@ The repository is deliberately just these seven files — the game needs nothing
 
 Polaris Mench makes **no network requests** and collects no data. There is no account, no analytics, no error reporting and no CDN round-trip — and unlike a privacy policy, this one is enforced by the browser's own CSP.
 
-| Question | Answer |
-| :--- | :--- |
-| Network requests | none — `connect-src 'none'` makes them impossible |
-| Account / sign-in | none |
-| Analytics / telemetry | none |
-| Data stored | one localStorage entry (`ludo3d.save.v2`) — the match and your preferences; it never leaves the device |
-| Permissions asked | none |
-| Removing your data | clear the browser's site storage — the game rebuilds cleanly next launch |
+<table width="100%">
+<thead><tr><th align="left">Question</th><th align="left">Answer</th></tr></thead><tbody>
+<tr><td align="left">Network requests</td><td align="left">none — <code>connect-src &#x27;none&#x27;</code> makes them impossible</td></tr>
+<tr><td align="left">Account / sign-in</td><td align="left">none</td></tr>
+<tr><td align="left">Analytics / telemetry</td><td align="left">none</td></tr>
+<tr><td align="left">Data stored</td><td align="left">one localStorage entry (<code>ludo3d.save.v2</code>) — the match and your preferences; it never leaves the device</td></tr>
+<tr><td align="left">Permissions asked</td><td align="left">none</td></tr>
+<tr><td align="left">Removing your data</td><td align="left">clear the browser&#x27;s site storage — the game rebuilds cleanly next launch</td></tr>
+</tbody></table>
+
 
 ## Requirements
 
