@@ -6,7 +6,7 @@ English | [فارسی](README.FA.md)
 
 **A complete 3D Ludo in one HTML file — desktop & mobile, Persian & English.**
 
-**Polaris Mench** (پولاریس منچ) is a full 3D Ludo table inside a single `index.html`: a warm wooden board you orbit, tilt and zoom with mouse, touch or keyboard; shaped tokens in three designs and eight colours; bots at three levels — or pass-and-play with up to four friends on one device; the complete classic ruleset — yard exits on a 6, captures, safe start squares, two-token blockades, bonus rolls, the triple-six forfeit and the exact-finish home lane; eight match modes including 2-vs-2 teams; automatic saving that lets you put a match down and pick it up later exactly where it stood; and a Persian/English interface that flips between full right-to-left and left-to-right with one tap. The 3D engine, the Persian typography and even the sound effects are baked into the file — it plays from a double-click with no install, no server, no account, and the browser is *forbidden by policy* from making a single network request.
+**Polaris Mench** (پولاریس منچ) is a full 3D Ludo table inside a single `index.html`: a warm wooden board you orbit, tilt and zoom with mouse, touch or keyboard; shaped tokens in three designs and eight colours; bots at three levels — or pass-and-play with up to four friends on one device; the complete classic ruleset — yard exits on a 6, captures, safe start squares, two-token blockades, bonus rolls, the third-six pass and the exact-finish home lane; eight match modes including 2-vs-2 teams; automatic saving that lets you put a match down and pick it up later exactly where it stood; and a Persian/English interface that swaps language with one tap while the layout itself stays fixed left-to-right in both languages (Persian text reads right-to-left inside its fixed slots). The 3D engine, the Persian typography and even the sound effects are baked into the file — it plays from a double-click with no install, no server, no account, and the browser is *forbidden by policy* from making a single network request.
 
 **V5 · 3D Ludo · 8 match modes · ≈746 KiB**
 
@@ -54,7 +54,7 @@ The game is deliberately cut into two halves that never leak into each other:
 
 - **A real 3D table, not a CSS board.** Orbit freely (drag / arrows), zoom (wheel / pinch), pan, and let the *auto-follow camera* glide behind whoever is playing — or take over with free view. Keyboard, mouse and touch are all first-class.
 - **Persian is a first-class citizen, not a skin.** The whole interface — lobby, banners, log, dialogs, digits — is authored in Persian on the same steady English-style layout, with Vazirmatn embedded; English is the guest with the same care. One tap flips the two, and the button always shows the *other* language's label.
-- **Rules with teeth.** Safe start squares, blockades that rivals can neither land on nor pass while your own tokens cross freely, bonus rolls for a 6 / a capture / a home arrival, three 6s forfeiting the turn, and a home lane that demands exact rolls — no overshooting.
+- **Rules with teeth.** Safe start squares, blockades that rivals can neither land on nor pass while your own tokens cross freely, bonus rolls for a 6 / a capture / entering the home lane, a third consecutive 6 passing the turn unplayed, and a home lane that demands exact rolls — no overshooting.
 - **Team play that actually cooperates.** In 2-vs-2 the victory is shared, and a player who finishes first keeps driving their partner's tokens instead of idling.
 - **Leaving is always safe.** The match autosaves after every turn into a hardened, schema-validated save; a corrupted blob recovers to a clean lobby instead of a crash, and old save formats are migrated.
 - **Offline is enforced, not promised.** A strict Content-Security-Policy (`default-src 'none'`, `connect-src 'none'`) plus fully inline fonts, styles and scripts means the browser *cannot* phone home even if it were asked to.
@@ -62,7 +62,7 @@ The game is deliberately cut into two halves that never leak into each other:
 
 ## Features
 
-- **Complete classic ruleset** — exit the yard on a 6 (up to three tries while your yard is full), move clockwise, capture lone rivals on ordinary squares, safe start squares, two-token blockades, bonus rolls, the triple-six forfeit, an exact-finish home lane, and finished tokens that can shuffle within the lane to free their outer squares.
+- **Complete classic ruleset** — exit the yard on a 6 (up to three tries while your yard is full), move clockwise, capture lone rivals on ordinary squares, safe start squares, two-token blockades, bonus rolls, the third-six pass, an exact-finish home lane, and finished tokens that can shuffle within the lane to free their outer squares.
 - **Eight match modes** — duels, last-man-against-many, 2-vs-2 teams, 3-vs-1, and free-for-alls for 2–4 (table below).
 - **Three bot levels + pass-and-play** — fill any seat with a bot (Easy / Normal / Hard) or hand the device around the table; mix humans and bots freely in the lobby.
 - **Three token designs × eight colours** — Classic, Shah (a little crown-topped pawn) and Dome, on eight seat colours; every player picks their look in the lobby.
@@ -84,7 +84,7 @@ The game is deliberately cut into two halves that never leak into each other:
 3. Landing on a lone rival token on an ordinary square captures it: back to its yard.
 4. Start squares are safe — no captures there, and any number of tokens may share them.
 5. Two of your own tokens on one ordinary square form a **blockade**: rivals can neither land on it nor pass it, while your own tokens cross freely.
-6. A 6, a capture or a home arrival earns a **bonus roll**; three 6s in a row forfeit the whole turn.
+6. A 6, a capture or moving a token **into its home lane** earns a **bonus roll**; a third 6 in a row is not played — the turn passes and earlier moves stand.
 7. After a full lap a token enters its 4-square coloured home lane; each square holds one token and overshooting is not allowed.
 8. Finished tokens rest on the home squares and may advance inside the lane to free their outer squares.
 9. The first player (or team) to bring all four tokens home wins; in team play a finished player keeps moving the partner's tokens.
@@ -231,10 +231,10 @@ Polaris Mench makes **no network requests** and collects no data. There is no ac
 <a name="self-tests"></a>
 ## Self-tests
 
-Open `index.html?test=1` and the results panel appears by itself — or call `LudoTest.run()` from the console on any load. 36 checks, all green on the shipped file:
+Open `index.html?test=1` and the results panel appears by itself — or call `LudoTest.run()` from the console on that same `?test=1` load (the test hook is not exposed in normal play, and the run restores your real game and save untouched). 36 checks, all green on the shipped file:
 
 - **i18n** — EN/FA key parity, every DOM `data-i18n` hook resolved, Persian digits, LTR layout lock, Vazirmatn actually applied.
-- **Engine rules** — yard exit only on 6, exact home-lane finish (no overshoot), captures on ordinary squares only (never on safe squares, teammates or the home lane), blockades blocking rivals — including home-lane entry — while own tokens cross, bonus roll on 6 / capture / home, three-6s forfeit, three-try yard entry, win detection solo and team.
+- **Engine rules** — yard exit only on 6, exact home-lane finish (no overshoot), captures on ordinary squares only (never on safe squares, teammates or the home lane), blockades blocking rivals — including home-lane entry — while own tokens cross, bonus roll on 6 / capture / entering the home lane, third-6 passes unplayed, three-try yard entry, win detection solo and team.
 - **Seats & persistence** — colour/model round-trips, inactive seats never sharing a colour, save/load byte-exact round-trip, invalid blobs rejected.
 - **Bots** — full games simulated for **all 8 modes × 3 levels** (plus a mixed-seats game) and required to finish.
 
