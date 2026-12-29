@@ -8,14 +8,14 @@ English | [فارسی](README.FA.md)
 
 **Polaris Mench** (پولاریس منچ) is a full 3D Ludo table inside a single `index.html`: a warm wooden board you orbit, tilt and zoom with mouse, touch or keyboard; shaped tokens in three designs and eight colours; bots at three levels — or pass-and-play with up to four friends on one device; the complete classic ruleset — yard exits on a 6, captures, safe start squares, two-token blockades, bonus rolls, the third-six pass and the exact-finish home lane; eight match modes including 2-vs-2 teams; automatic saving that lets you put a match down and pick it up later exactly where it stood; and a Persian/English interface that swaps language with one tap while the layout itself stays fixed left-to-right in both languages (Persian text reads right-to-left inside its fixed slots). The 3D engine, the Persian typography and even the sound effects are baked into the file — it plays from a double-click with no install, no server, no account, and the browser is *forbidden by policy* from making a single network request.
 
-**V5 · 3D Ludo · 8 match modes · ≈746 KiB**
+**V6 · 3D Ludo · 8 match modes · ≈747 KiB**
 
-[![offline 100%](https://img.shields.io/badge/offline-100%25-0b7d72)](#)
-[![one HTML file](https://img.shields.io/badge/file-one%20HTML-2dd4bf)](#)
-[![no telemetry](https://img.shields.io/badge/telemetry-none-0b7d72)](#)
-[![zero dependencies](https://img.shields.io/badge/dependencies-0-2ea44f)](#)
-[![Persian and English](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#)
-[![Apache 2.0 license](https://img.shields.io/badge/license-Apache--2.0-blue)](#)
+[![offline 100%](https://img.shields.io/badge/offline-100%25-0b7d72)](#privacy-data)
+[![one HTML file](https://img.shields.io/badge/file-one%20HTML-2dd4bf)](#install)
+[![no telemetry](https://img.shields.io/badge/telemetry-none-0b7d72)](#privacy-data)
+[![zero dependencies](https://img.shields.io/badge/dependencies-0-2ea44f)](#how-it-works)
+[![Persian and English](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#features)
+[![Apache 2.0 license](https://img.shields.io/badge/license-Apache--2.0-blue)](#license)
 
 **▶ [Play online](https://polaris-void.github.io/Polaris-Mench/)** · **⬇ [Download Polaris-Mench.html (V6)](https://github.com/Polaris-Void/Polaris-Mench/releases/download/V6/Polaris-Mench.html)** · [Features](#features) · [Match modes](#match-modes--one-board-eight-ways-to-play) · [Controls](#controls--shortcuts)
 
@@ -225,7 +225,7 @@ Polaris Mench makes **no network requests** and collects no data. There is no ac
 ## Requirements
 
 - A modern browser with WebGL: Chrome, Edge, Brave, Vivaldi, Opera, Firefox or Safari — desktop, and on phones any browser that can open a local HTML file (Chrome / Firefox on Android).
-- About 745 KB of disk (and ~266 KB gzipped if you serve it over a network anyway).
+- About 747 KiB of disk (and ~266 KB gzipped if you serve it over a network anyway).
 - Nothing else — no server, no build, no account, no font downloads.
 
 <a name="self-tests"></a>
@@ -254,7 +254,7 @@ Yes — up to four on one device (pass & play), including 2-vs-2 teams. Online p
 **Does it work on a phone?**
 Yes — touch orbit/zoom/pan are native, the lobby reflows to phone width, and the file runs straight from local storage.
 
-**Why is the file ~745 KB?**
+**Why is the file ~747 KiB?**
 Because it carries everything: three.js r160, the complete Vazirmatn Persian font (three subsets), the sounds' synthesizer and the game itself. It is one download, once.
 
 **Is the code readable?**
