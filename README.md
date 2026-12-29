@@ -17,7 +17,7 @@ English | [فارسی](README.FA.md)
 [![Persian and English](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#features)
 [![Apache 2.0 license](https://img.shields.io/badge/license-Apache--2.0-blue)](#license)
 
-**▶ [Play online](https://polaris-void.github.io/Polaris-Mench/)** · **⬇ [Download Polaris-Mench.html (V6)](https://github.com/Polaris-Void/Polaris-Mench/releases/download/V6/Polaris-Mench.html)** · [Features](#features) · [Match modes](#match-modes--one-board-eight-ways-to-play) · [Controls](#controls--shortcuts)
+**▶ [Play online](https://polaris-void.github.io/Polaris-Mench/#lang=en)** · **⬇ [Download Polaris-Mench.html (V6)](https://github.com/Polaris-Void/Polaris-Mench/releases/download/V6/Polaris-Mench.html)** · [Features](#features) · [Match modes](#match-modes--one-board-eight-ways-to-play) · [Controls](#controls--shortcuts)
 
 </div>
 
@@ -170,7 +170,7 @@ Preferences are remembered where they belong:
 2. Double-click it. It opens in your browser and you are at the lobby.
 3. That's all — keep the file anywhere (USB stick, network share, e-mail); it is the whole game.
 
-Prefer zero downloads? The same single file runs in a browser tab from this repository's GitHub Pages link — `https://polaris-void.github.io/Polaris-Mench/`.
+Prefer zero downloads? The same single file runs in a browser tab from this repository's GitHub Pages link — `https://polaris-void.github.io/Polaris-Mench/#lang=en`.
 
 <a name="install-mobile"></a>
 ### Mobile

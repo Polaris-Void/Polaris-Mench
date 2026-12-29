@@ -23,7 +23,7 @@
 [![فارسی و انگلیسی](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#features-fa)
 [![مجوز آپاچی ۲](https://img.shields.io/badge/license-Apache--2.0-blue)](#license-fa)
 
-**▶ [بازی آنلاین](https://polaris-void.github.io/Polaris-Mench/)** · **⬇ [دانلود Polaris-Mench.html (نسخهٔ ۶)](https://github.com/Polaris-Void/Polaris-Mench/releases/download/V6/Polaris-Mench.html)**
+**▶ [بازی آنلاین](https://polaris-void.github.io/Polaris-Mench/#lang=fa)** · **⬇ [دانلود Polaris-Mench.html (نسخهٔ ۶)](https://github.com/Polaris-Void/Polaris-Mench/releases/download/V6/Polaris-Mench.html)**
 
 </div>
 
@@ -178,7 +178,7 @@
 2. رویش دابل‌کلیک کنید. در مرورگر باز می‌شود و مستقیم در لابی هستید.
 3. همین — فایل را هر جا خواستید نگه دارید (فلش، فضای شبکه، ایمیل به خودتان)؛ کلِ بازی همین است.
 
-بی‌خیالِ دانلود؟ همین تک‌فایل در یک تبِ مرورگر، از پیوند GitHub Pages همین مخزن اجرا می‌شود — `https://polaris-void.github.io/Polaris-Mench/`.
+بی‌خیالِ دانلود؟ همین تک‌فایل در یک تبِ مرورگر، از پیوند GitHub Pages همین مخزن اجرا می‌شود — `https://polaris-void.github.io/Polaris-Mench/#lang=fa`.
 
 <a name="install-mobile-fa"></a>
 ### نصب — موبایل
