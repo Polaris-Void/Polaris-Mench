@@ -17,7 +17,7 @@ English | [فارسی](README.FA.md)
 [![Persian and English](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#)
 [![Apache 2.0 license](https://img.shields.io/badge/license-Apache--2.0-blue)](#)
 
-**▶ [Play online](https://polaris-void.github.io/Polaris-Mench/)** · **⬇ [Download Polaris-Mench.html (V5)](https://github.com/Polaris-Void/Polaris-Mench/releases/download/V5/Polaris-Mench.html)** · [Features](#features) · [Match modes](#match-modes--one-board-eight-ways-to-play) · [Controls](#controls--shortcuts)
+**▶ [Play online](https://polaris-void.github.io/Polaris-Mench/)** · **⬇ [Download Polaris-Mench.html (V6)](https://github.com/Polaris-Void/Polaris-Mench/releases/download/V6/Polaris-Mench.html)** · [Features](#features) · [Match modes](#match-modes--one-board-eight-ways-to-play) · [Controls](#controls--shortcuts)
 
 </div>
 
