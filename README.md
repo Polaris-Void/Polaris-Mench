@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="PREVIEW.png" alt="Polaris Mench — a live 3D Ludo match: the wooden board, tokens on the track, the die in Red's yard" width="100%">
+<img src="PREVIEW.png" alt="Polaris Mench — a live match: the wooden board, tokens on the track, the die in Red's yard" width="100%">
 
 English | [فارسی](README.FA.md)
 
-**A complete 3D Ludo in one HTML file — desktop & mobile, Persian & English.**
+**Polaris Mench, complete in one HTML file — desktop & mobile, Persian & English.**
 
-**Polaris Mench** (پولاریس منچ) is a full 3D Ludo table inside a single `index.html`: a warm wooden board you orbit, tilt and zoom with mouse, touch or keyboard; shaped tokens in three designs and eight colours; bots at three levels — or pass-and-play with up to four friends on one device; the complete classic ruleset — yard exits on a 6, captures, safe start squares, two-token blockades, bonus rolls, the third-six pass and the exact-finish home lane; eight match modes including 2-vs-2 teams; automatic saving that lets you put a match down and pick it up later exactly where it stood; and a Persian/English interface that swaps language with one tap while the layout itself stays fixed left-to-right in both languages (Persian text reads right-to-left inside its fixed slots). The 3D engine, the Persian typography and even the sound effects are baked into the file — it plays from a double-click with no install, no server, no account, and the browser is *forbidden by policy* from making a single network request.
+**Polaris Mench** (پولاریس منچ) is a full Mench table inside a single `index.html`: a warm wooden board you orbit, tilt and zoom with mouse, touch or keyboard; shaped tokens in three designs and eight colours; bots at three levels — or pass-and-play with up to four friends on one device; the complete classic ruleset — yard exits on a 6, captures, safe start squares, two-token blockades, bonus rolls, the third-six pass and the exact-finish home lane; eight match modes including 2-vs-2 teams; automatic saving that lets you put a match down and pick it up later exactly where it stood; and a Persian/English interface that swaps language with one tap while the layout itself stays fixed left-to-right in both languages (Persian text reads right-to-left inside its fixed slots). The WebGL engine, the Persian typography and even the sound effects are baked into the file — it plays from a double-click with no install, no server, no account, and the browser is *forbidden by policy* from making a single network request.
 
-**V6 · 3D Ludo · 8 match modes · ≈747 KiB**
+**V6 · Polaris Mench · 8 match modes · ≈751 KiB**
 
 [![offline 100%](https://img.shields.io/badge/offline-100%25-0b7d72)](#privacy-data)
 [![one HTML file](https://img.shields.io/badge/file-one%20HTML-2dd4bf)](#install)
@@ -46,13 +46,13 @@ You can put `index.html` on a USB stick, e-mail it to yourself, or bury it in an
 The game is deliberately cut into two halves that never leak into each other:
 
 - **A pure rules engine.** The board (an 11×11 classic Ludo track: 40 outer cells + a 4-square coloured home lane per seat), legal-move generation, captures, blockades, bonus rolls and win detection are plain functions over a small state object — no DOM, no `THREE`, no rendering. The same engine drives the screen, the bots and the tests.
-- **A 3D stage that only renders.** three.js r160 draws the board, the tokens and the dice and reads *nothing but engine state*: it can be replaced, paused or re-skinned without touching a single rule.
+- **A WebGL stage that only renders.** three.js r160 draws the board, the tokens and the dice and reads *nothing but engine state*: it can be replaced, paused or re-skinned without touching a single rule.
 - **Bots are honest players.** The AI reads the engine's legal moves and scores them — it never peeks at the coming dice or bends a rule; the self-tests prove every level finishes full games in every mode.
 - **Preferences never touch the rules.** Language, speed, sound, camera — all of it is presentation. Switching them mid-turn cannot change what is legal.
 
 ## What makes it different
 
-- **A real 3D table, not a CSS board.** Orbit freely (drag / arrows), zoom (wheel / pinch), pan, and let the *auto-follow camera* glide behind whoever is playing — or take over with free view. Keyboard, mouse and touch are all first-class.
+- **A real table, not a CSS board.** Orbit freely (drag / arrows), zoom (wheel / pinch), pan, and let the *auto-follow camera* glide behind whoever is playing — or take over with free view. Keyboard, mouse and touch are all first-class.
 - **Persian is a first-class citizen, not a skin.** The whole interface — lobby, banners, log, dialogs, digits — is authored in Persian on the same steady English-style layout, with Vazirmatn embedded; English is the guest with the same care. One tap flips the two, and the button always shows the *other* language's label.
 - **Rules with teeth.** Safe start squares, blockades that rivals can neither land on nor pass while your own tokens cross freely, bonus rolls for a 6 / a capture / entering the home lane, a third consecutive 6 passing the turn unplayed, and a home lane that demands exact rolls — no overshooting.
 - **Team play that actually cooperates.** In 2-vs-2 the victory is shared, and a player who finishes first keeps driving their partner's tokens instead of idling.
@@ -75,6 +75,7 @@ The game is deliberately cut into two halves that never leak into each other:
 - **Two languages, one steady layout** — every word, label and digit swaps in place; the layout itself never mirrors. Zero page reload.
 - **Vazirmatn embedded** — the variable Persian font ships as base64 `woff2` in three unicode-range subsets; no font ever downloads.
 - **Hard CSP** — `default-src 'none'`, `connect-src 'none'`, everything inline; external references are refused at build time, not just at runtime.
+- **Steady on phones** — the board is sized to the stable small viewport (`100svh`) and ignores the height-only resizes of a mobile browser's showing/hiding URL bar, so the table never flickers or jumps while you touch it; touch devices also get a capped drawing buffer, lighter materials and no glass-blur compositing over the canvas, with adaptive resolution only after sustained slow frames.
 - **36 self-tests** — one URL (`?test=1`) opens a panel and runs them in your browser.
 
 ## The rules, in brief
@@ -183,7 +184,7 @@ Prefer zero downloads? The same single file runs in a browser tab from this repo
 
 1. **One file, five ingredients.** At build time, esbuild bundles the game plus three.js r160 into a single IIFE; the stylesheet, the Persian fonts, the DOM and the boot code are stitched around it — and the build re-reads the artifact to assert: CSP present, `connect-src 'none'`, zero external `link`/`script`/`@import`/`url()` references.
 2. **A pure engine.** The track (40 cells), the four home lanes, START/SAFE constants and all of move generation, capture, blockade, bonus and win logic are plain functions on a state object — deterministic, render-free, and therefore unit-testable.
-3. **A 3D stage.** three.js r160 renders the wooden board, RoundedBoxGeometry-based tokens and a tumbling 3D die, lit through a PMREM room environment; OrbitControls supplies mouse, touch and keyboard camera control.
+3. **A WebGL stage.** three.js r160 renders the wooden board, RoundedBoxGeometry-based tokens and a tumbling die, lit through a PMREM room environment; OrbitControls supplies mouse, touch and keyboard camera control.
 4. **Bots.** A scoring function evaluates captures, home arrivals, safe squares, blockades, progress and threat exposure; the three difficulty levels differ in weights and randomness only — and never look at the next dice.
 5. **Persistence.** Every turn is autosaved as `{v:2, game, settings}` into one localStorage key; on load the blob is schema-validated (phase, mode, dice range, log, scores), the previous `v1` format is migrated, and anything unreadable falls back to a clean lobby.
 6. **Sound.** Rolls, captures and wins are synthesized at runtime with WebAudio oscillators and noise buffers — zero audio files to load or license.
@@ -225,7 +226,7 @@ Polaris Mench makes **no network requests** and collects no data. There is no ac
 ## Requirements
 
 - A modern browser with WebGL: Chrome, Edge, Brave, Vivaldi, Opera, Firefox or Safari — desktop, and on phones any browser that can open a local HTML file (Chrome / Firefox on Android).
-- About 747 KiB of disk (and ~266 KB gzipped if you serve it over a network anyway).
+- About 751 KiB of disk (and ~266 KB gzipped if you serve it over a network anyway).
 - Nothing else — no server, no build, no account, no font downloads.
 
 <a name="self-tests"></a>
@@ -252,15 +253,15 @@ Into one localStorage entry on your own device. Reopen the file and you are back
 Yes — up to four on one device (pass & play), including 2-vs-2 teams. Online play is deliberately absent: there is no server, so there is nothing to connect to.
 
 **Does it work on a phone?**
-Yes — touch orbit/zoom/pan are native, the lobby reflows to phone width, and the file runs straight from local storage.
+Yes — touch orbit/zoom/pan are native, the lobby reflows to phone width (portrait and landscape), the board stays put when the browser URL bar shows or hides, and the file runs straight from local storage.
 
-**Why is the file ~747 KiB?**
+**Why is the file ~751 KiB?**
 Because it carries everything: three.js r160, the complete Vazirmatn Persian font (three subsets), the sounds' synthesizer and the game itself. It is one download, once.
 
 **Is the code readable?**
 The shipped file is minified for size, but nothing is hidden: the CSP, the save schema and all 36 self-tests (`index.html?test=1`) run in the open and can be inspected, and this README documents the architecture end to end.
 
-**The page says "3D unavailable"?**
+**The page says "Board unavailable"?**
 Your browser or device could not start WebGL — enable hardware acceleration (or update the browser) and reload. The message is bilingual; nothing else on the page is broken.
 
 **Does the lobby remember my seat picks?**
@@ -276,7 +277,7 @@ To report a vulnerability or unintended behavior, open a report in the [Issues](
 
 ## Acknowledgements
 
-The 3D engine is [three.js](https://github.com/mrdoob/three.js) r160 (MIT License, © 2010–2024 three.js authors), bundled locally. The Persian typography is [Vazirmatn](https://github.com/rastikerdar/vazirmatn) by Saber Rastikerdar and contributors (SIL Open Font License 1.1), embedded as base64 subsets. The complete license texts of both are embedded inside `index.html` itself.
+The rendering engine is [three.js](https://github.com/mrdoob/three.js) r160 (MIT License, © 2010–2024 three.js authors), bundled locally. The Persian typography is [Vazirmatn](https://github.com/rastikerdar/vazirmatn) by Saber Rastikerdar and contributors (SIL Open Font License 1.1), embedded as base64 subsets. The complete license texts of both are embedded inside `index.html` itself.
 
 ## License
 
